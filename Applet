@@ -1,0 +1,16 @@
+import java.applet.Applet;
+import java.awt.*;
+
+/* <applet code="TextStyle" width=400 height=200></applet> */
+public class TextStyle extends Applet {
+    public void paint(Graphics g) {
+        Font f = new Font("Arial", Font.BOLD, 20);
+        g.setFont(f);
+        g.setColor(Color.red);
+        g.drawString("Red Bold Message", 50, 50);
+
+        g.setFont(new Font("Courier", Font.ITALIC, 30));
+        g.setColor(Color.blue);
+        g.drawString("Blue Italic Message", 50, 120);
+    }
+}
